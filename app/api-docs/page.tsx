@@ -3,6 +3,7 @@
 // "country availability API", "service blocked-country API" type queries.
 
 import type { Metadata } from 'next';
+import ApiPlayground from '@/components/ApiPlayground';
 
 export const revalidate = 86400;
 
@@ -21,6 +22,15 @@ export default function ApiDocsPage() {
         Updated automatically. Use it to power compliance checks, regional
         feature flags, or any app that needs to know "is X available in Y."
       </p>
+
+      <h2>Try it live</h2>
+      <p>No key, no signup. Edit the service or country and hit Run — this calls the real endpoint:</p>
+      <ApiPlayground />
+
+      <div className="cta-banner" style={{ marginTop: '1.5rem' }}>
+        <strong>Need production access? Higher limits · SLA · webhooks · historical data.</strong>
+        <a href="/business">Talk to us →</a>
+      </div>
 
       <h2>Data quality, honestly</h2>
       <p style={{ background: '#fffbea', borderLeft: '3px solid #ffc107', padding: '0.7rem 1rem', borderRadius: '0 6px 6px 0' }}>

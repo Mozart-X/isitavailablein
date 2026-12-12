@@ -61,7 +61,7 @@ scripts/
   deploy.yml                     # auto-deploy on push to main
 ```
 
-## Deploy — step by step
+## Deploy - step by step
 
 ### 1. Push to GitHub
 

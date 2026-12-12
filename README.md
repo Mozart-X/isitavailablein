@@ -137,10 +137,6 @@ Repo → Settings → Secrets and variables → Actions → New repository secre
 4. Add `npm run scrape:[service]` to `package.json`
 5. Commit — next cron run picks it up
 
-## Auto-resume helper (Windows AHK)
-
-If you want to pick up work on this project automatically after a Claude token reset, see `tools/resume.ahk`. It wakes the PC (if Task Scheduler is configured) and opens Claude with the checkpoint prompt.
-
 ## License
 
 MIT
